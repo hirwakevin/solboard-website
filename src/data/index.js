@@ -1,0 +1,363 @@
+export const SITE = {
+  name: 'SOLBOARD',
+  tagline: 'Solar Digital Billboard Co.',
+  description: 'Solar-powered digital billboards for the next generation of outdoor advertising.',
+  email: 'hello@solboard.co',
+  phone: '+250 788 000 000',
+  address: 'KG 11 Ave, Kigali, Rwanda',
+  social: {
+    twitter: 'https://twitter.com/solboard',
+    linkedin: 'https://linkedin.com/company/solboard',
+    instagram: 'https://instagram.com/solboard',
+  },
+}
+
+export const NAV_LINKS = [
+  { label: 'Home', href: '/' },
+  { label: 'Products', href: '/products' },
+  { label: 'How It Works', href: '/how-it-works' },
+  { label: 'Locations', href: '/locations' },
+  { label: 'About', href: '/about' },
+  { label: 'Contact', href: '/contact' },
+]
+
+export const STATS = [
+  { value: 100, suffix: '%', label: 'Solar Powered' },
+  { value: 24, suffix: '/7', label: 'Always On' },
+  { value: 15000, suffix: ' nits', label: 'Peak Brightness' },
+  { value: 0, suffix: ' tons', label: 'CO₂ per year' },
+]
+
+export const FEATURES = [
+  {
+    icon: '☀',
+    title: '100% Solar Powered',
+    desc: 'Every billboard runs entirely on solar energy. Zero grid dependency, zero carbon footprint. Pure, renewable power from the sun.',
+  },
+  {
+    icon: '◉',
+    title: 'Ultra-Bright LED Display',
+    desc: '15,000 nit panels visible in direct sunlight. Rain, dust, or heatwave — your message never fades or dims.',
+  },
+  {
+    icon: '⟳',
+    title: 'Remote Content Management',
+    desc: 'Update your ads from anywhere in the world. Schedule campaigns, swap creatives, and track views — all in real time.',
+  },
+  {
+    icon: '⚡',
+    title: 'Battery Backup System',
+    desc: 'LiFePO₄ battery reserves keep your billboard shining through the night and on overcast days.',
+  },
+  {
+    icon: '📡',
+    title: 'LTE Connected',
+    desc: 'Embedded LTE modem provides real-time diagnostics, uptime monitoring, and instant content delivery.',
+  },
+  {
+    icon: '🛡',
+    title: 'IP65 Weatherproof',
+    desc: 'Built for African climates. Dust-sealed, rain-resistant, and rated for extreme heat and UV exposure.',
+  },
+]
+
+export const PRODUCTS = [
+  {
+    id: 'solboard-pro',
+    name: 'SOLBOARD PRO',
+    size: '14m × 4.8m',
+    nits: '15,000',
+    resolution: '4K Ultra HD',
+    battery: '120 kWh LiFePO₄',
+    solar: '8 panels · 4.2 kW',
+    uptime: '99.97%',
+    best: 'Highway corridors & arterial roads',
+    color: '#22c55e',
+    tag: 'MOST POPULAR',
+    desc: 'Our flagship billboard. Maximum visibility, maximum impact. Designed for high-speed corridors where you have 3 seconds to make an impression.',
+  },
+  {
+    id: 'solboard-city',
+    name: 'SOLBOARD CITY',
+    size: '8m × 3m',
+    nits: '10,000',
+    resolution: '2K HD',
+    battery: '60 kWh LiFePO₄',
+    solar: '4 panels · 2.1 kW',
+    uptime: '99.95%',
+    best: 'Shopping districts & urban centres',
+    color: '#16a34a',
+    tag: 'URBAN GRADE',
+    desc: 'Compact and precise. Built for pedestrian zones where dwell time is higher and your creative needs to work harder.',
+  },
+  {
+    id: 'solboard-event',
+    name: 'SOLBOARD EVENT',
+    size: '6m × 2m',
+    nits: '8,000',
+    resolution: '1080p',
+    battery: '40 kWh LiFePO₄',
+    solar: '3 panels · 1.6 kW',
+    uptime: '99.9%',
+    best: 'Events, stadiums & temporary installs',
+    color: '#0f9347',
+    tag: 'PORTABLE',
+    desc: 'Mobile and rapid-deploy. Set up in hours, look permanent. Perfect for events, activations, and seasonal campaigns.',
+  },
+]
+
+export const LOCATIONS = [
+  {
+    id: 'kigali-highway',
+    name: 'Kigali Highway Corridor',
+    city: 'Kigali',
+    country: 'Rwanda',
+    type: 'Highway',
+    impressions: '2.4M+',
+    available: true,
+    desc: 'Prime position on the KN 5 Rd arterial route, 2km from Kigali CBD. High vehicle throughput, 24/7 visibility.',
+  },
+  {
+    id: 'nyabugogo',
+    name: 'Nyabugogo Junction',
+    city: 'Kigali',
+    country: 'Rwanda',
+    type: 'Junction',
+    impressions: '3.1M+',
+    available: true,
+    desc: 'Rwanda\'s busiest transit junction. Every minibus, motorcycle taxi, and commuter passes this board.',
+  },
+  {
+    id: 'airport-road',
+    name: 'Airport Road Gateway',
+    city: 'Kigali',
+    country: 'Rwanda',
+    type: 'Airport',
+    impressions: '1.8M+',
+    available: false,
+    desc: 'First and last impression for every visitor. High-income travellers and business delegates.',
+  },
+  {
+    id: 'kicukiro',
+    name: 'Kicukiro Commercial Hub',
+    city: 'Kigali',
+    country: 'Rwanda',
+    type: 'Commercial',
+    impressions: '2.0M+',
+    available: true,
+    desc: 'Dominant position at the Kicukiro market zone. Mixed traffic — pedestrian and vehicle — all day.',
+  },
+]
+
+export const COMPONENTS = {
+  displays: [
+    {
+      id: 'led-pro-4k',
+      name: 'LED Display Pro 4K',
+      size: '14m × 4.8m',
+      resolution: '3840 × 1320',
+      brightness: '15,000 nits',
+      refresh: '3,840 Hz',
+      lifespan: '100,000 hrs',
+      protection: 'IP65',
+      viewing: '160°',
+      desc: 'Our flagship outdoor LED panel. Engineered for highway visibility at 200m+ in direct sunlight.',
+      badge: 'FLAGSHIP',
+      color: '#22c55e',
+    },
+    {
+      id: 'led-city-2k',
+      name: 'LED Display City 2K',
+      size: '8m × 3m',
+      resolution: '2560 × 960',
+      brightness: '10,000 nits',
+      refresh: '1,920 Hz',
+      lifespan: '100,000 hrs',
+      protection: 'IP65',
+      viewing: '155°',
+      desc: 'Compact urban panel built for pedestrian zones. Sharp visuals, precise color accuracy.',
+      badge: 'URBAN',
+      color: '#16a34a',
+    },
+    {
+      id: 'led-event',
+      name: 'LED Display Event',
+      size: '6m × 2m',
+      resolution: '1920 × 640',
+      brightness: '8,000 nits',
+      refresh: '1,920 Hz',
+      lifespan: '80,000 hrs',
+      protection: 'IP54',
+      viewing: '150°',
+      desc: 'Modular panels for temporary installs, events, and activations. Deploy in hours.',
+      badge: 'PORTABLE',
+      color: '#4ade80',
+    },
+  ],
+  solarPanels: [
+    {
+      id: 'panel-mono-700',
+      name: 'Mono PERC 700W',
+      power: '700 Wp',
+      efficiency: '22.3%',
+      dimensions: '2278 × 1134mm',
+      weight: '32 kg',
+      tempCoeff: '-0.34%/°C',
+      warranty: '25 years',
+      desc: 'Top-tier monocrystalline panel with PERC cell technology. Maximum output in limited roof space.',
+      badge: 'BEST EFFICIENCY',
+      color: '#0ea5e9',
+    },
+    {
+      id: 'panel-bifacial-600',
+      name: 'Bifacial 600W',
+      power: '600 Wp',
+      efficiency: '20.8%',
+      dimensions: '2094 × 1038mm',
+      weight: '28 kg',
+      tempCoeff: '-0.30%/°C',
+      warranty: '30 years',
+      desc: 'Dual-sided panel harvests reflected light for up to 25% more yield. Ideal for elevated mounts.',
+      badge: 'DUAL SIDED',
+      color: '#38bdf8',
+    },
+    {
+      id: 'panel-flex-200',
+      name: 'Flexible 200W',
+      power: '200 Wp',
+      efficiency: '18.1%',
+      dimensions: '1480 × 680mm',
+      weight: '4.2 kg',
+      tempCoeff: '-0.38%/°C',
+      warranty: '10 years',
+      desc: 'Ultra-thin flexible panel for curved surfaces and portable deployments. Lightweight and durable.',
+      badge: 'LIGHTWEIGHT',
+      color: '#7dd3fc',
+    },
+  ],
+  batteries: [
+    {
+      id: 'battery-lfp-120',
+      name: 'LiFePO₄ 120 kWh',
+      capacity: '120 kWh',
+      chemistry: 'LiFePO₄',
+      cycles: '6,000+',
+      efficiency: '96.5%',
+      warranty: '10 years',
+      protection: 'IP55 · BMS included',
+      desc: 'Industrial-grade battery bank for flagship billboards. Powers a full display for 72+ hours off-grid.',
+      badge: 'FLAGSHIP',
+      color: '#f59e0b',
+    },
+    {
+      id: 'battery-lfp-60',
+      name: 'LiFePO₄ 60 kWh',
+      capacity: '60 kWh',
+      chemistry: 'LiFePO₄',
+      cycles: '6,000+',
+      efficiency: '96.0%',
+      warranty: '10 years',
+      protection: 'IP55 · BMS included',
+      desc: 'Mid-range storage for city and urban billboard units. Reliable backup through nights and overcast days.',
+      badge: 'STANDARD',
+      color: '#fbbf24',
+    },
+    {
+      id: 'battery-lfp-40',
+      name: 'LiFePO₄ 40 kWh',
+      capacity: '40 kWh',
+      chemistry: 'LiFePO₄',
+      cycles: '5,000+',
+      efficiency: '95.5%',
+      warranty: '8 years',
+      protection: 'IP44 · BMS included',
+      desc: 'Compact pack for event and portable units. Easy transport, fast installation, smart BMS built-in.',
+      badge: 'COMPACT',
+      color: '#fcd34d',
+    },
+  ],
+}
+
+export const TEAM = [
+  {
+    name: 'Amina Uwase',
+    role: 'CEO & Co-Founder',
+    bio: 'Former renewable energy engineer at REG. Passionate about decarbonising African advertising infrastructure.',
+  },
+  {
+    name: 'Jean-Baptiste Nkurunziza',
+    role: 'CTO',
+    bio: '10 years in embedded systems and IoT. Designed the solar charge controller powering every Solboard unit.',
+  },
+  {
+    name: 'Diane Ingabire',
+    role: 'Head of Sales',
+    bio: 'Built partnerships with 40+ brands across East Africa. She\'ll find the right location for your campaign.',
+  },
+  {
+    name: 'Eric Mugenzi',
+    role: 'Lead Hardware Engineer',
+    bio: 'Structural and electrical engineering veteran. Responsible for every panel, pole, and battery bank we install.',
+  },
+]
+
+export const TICKER_ITEMS = [
+  '☀ 100% Solar Powered',
+  '◉ Zero Carbon Footprint',
+  '⚡ 24/7 Operation',
+  '📡 Real-Time Remote Management',
+  '🌍 Built for Africa',
+  '◈ 15,000 Nit Displays',
+  '⟳ Instant Content Updates',
+  '🛡 IP65 Weatherproof',
+]
+
+export const HOW_IT_WORKS_STEPS = [
+  {
+    num: '01',
+    title: 'Solar Harvest',
+    desc: 'High-efficiency monocrystalline panels mounted on top of each billboard absorb sunlight from dawn to dusk. Our panels achieve up to 22% efficiency — among the highest commercially available.',
+    icon: '☀',
+  },
+  {
+    num: '02',
+    title: 'Smart Storage',
+    desc: 'Power flows into LiFePO₄ lithium iron phosphate battery banks — the safest, longest-lasting chemistry available. An intelligent MPPT charge controller maximises harvest while protecting battery health.',
+    icon: '⚡',
+  },
+  {
+    num: '03',
+    title: 'Always-On Display',
+    desc: 'The inverter delivers clean power to the 4K LED display 24 hours a day. Brightness adapts automatically to ambient light. Battery reserves keep the board running through nights and cloudy days.',
+    icon: '◉',
+  },
+  {
+    num: '04',
+    title: 'Cloud Control',
+    desc: 'An embedded LTE modem connects each board to our cloud dashboard. Schedule campaigns, swap creatives, monitor energy output, and get uptime alerts — from any device, anywhere in the world.',
+    icon: '📡',
+  },
+]
+
+export const FAQS = [
+  {
+    q: 'What happens at night or on cloudy days?',
+    a: 'Every Solboard unit carries enough battery reserve to run the full display for 48+ hours with no solar input. Cloudy days rarely reduce output significantly — diffuse light still powers the panels.',
+  },
+  {
+    q: 'How long does installation take?',
+    a: 'A standard Solboard Pro installation takes 2–3 days from site survey to live display. No grid connection or trenching required.',
+  },
+  {
+    q: 'Can I update my content remotely?',
+    a: 'Yes. Our cloud CMS lets you schedule, update, and monitor your campaign in real time from any browser or mobile device.',
+  },
+  {
+    q: 'What is the minimum booking period?',
+    a: 'We offer flexible bookings from 2-week sprints to annual contracts. The longer the booking, the better the rate.',
+  },
+  {
+    q: 'Do you offer installation outside Kigali?',
+    a: 'We are currently expanding into other Rwandan cities and East African markets. Contact us to discuss site feasibility.',
+  },
+]
